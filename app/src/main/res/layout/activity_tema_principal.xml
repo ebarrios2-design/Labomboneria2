@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tema_principal_title"
+        android:textColor="#197A1E"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/amakao" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="441dp"
+        android:layout_marginTop="12dp"
+        android:justificationMode="inter_word"
+        android:text="@string/descripci_n_del_producto_servicio_escribe_aqui"
+        android:textColor="#197A1E"
+        android:textSize="14sp" />
+
+
+
+
+
+    <include layout="@layout/view_back_to_menu"/>
+</LinearLayout>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#FDFDFD"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="@string/menu_title"
+            android:textSize="22sp"
+            android:textColor="#197A1E"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnTemaPrincipal"
+            android:text="@string/menu_tema_principal"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnMisionVision"
+            android:text="@string/menu_mision_vision"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnQuienesSomos"
+            android:text="@string/menu_quienes_somos"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnGaleria"
+            android:text="@string/menu_galeria"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnVideo"
+            android:text="@string/menu_video"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnContactanos"
+            android:text="@string/menu_contactanos"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnRedes"
+            android:text="@string/menu_redes"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnCalculo"
+            android:text="@string/menu_calculo"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#197A1E"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnSalir"
+            android:text="@string/menu_salir"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#E00B52"
+            android:textColor="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>

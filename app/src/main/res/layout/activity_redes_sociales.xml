@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="@string/redes_title"
+        android:textColor="#197A1E"
+        android:textSize="20sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnInstagram"
+        android:text="@string/instagram"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#197A1E"
+        android:textColor="@android:color/black"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnFacebook"
+        android:text="@string/facebook"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#197A1E"
+        android:textColor="@android:color/black"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnTikTok"
+        android:text="@string/tiktok"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#197A1E"
+        android:textColor="@android:color/black"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <include layout="@layout/view_back_to_menu"/>
+</LinearLayout>
