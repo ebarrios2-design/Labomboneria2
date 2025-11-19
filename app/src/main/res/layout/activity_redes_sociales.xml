@@ -7,38 +7,40 @@
     android:layout_height="match_parent">
 
     <TextView
+        android:layout_width="match_parent"
+        android:layout_height="173dp"
+        android:gravity="center"
         android:text="@string/redes_title"
-        android:textColor="#197A1E"
+        android:textColor="#7A3928"
         android:textSize="20sp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
+        android:textStyle="bold" />
 
     <Button
         android:id="@+id/btnInstagram"
-        android:text="@string/instagram"
-        android:layout_marginTop="12dp"
-        android:backgroundTint="#197A1E"
-        android:textColor="@android:color/black"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="103dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#7A3928"
+        android:text="@string/instagram"
+        android:textColor="@android:color/black" />
 
     <Button
         android:id="@+id/btnFacebook"
-        android:text="@string/facebook"
-        android:layout_marginTop="8dp"
-        android:backgroundTint="#197A1E"
-        android:textColor="@android:color/black"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="91dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#7A3928"
+        android:text="@string/facebook"
+        android:textColor="@android:color/black" />
 
     <Button
         android:id="@+id/btnTikTok"
-        android:text="@string/tiktok"
-        android:layout_marginTop="8dp"
-        android:backgroundTint="#197A1E"
-        android:textColor="@android:color/black"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="89dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#7A3928"
+        android:text="@string/tiktok"
+        android:textColor="@android:color/black" />
 
     <include layout="@layout/view_back_to_menu"/>
 </LinearLayout>

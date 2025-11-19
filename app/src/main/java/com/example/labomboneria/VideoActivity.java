@@ -17,7 +17,7 @@ public class VideoActivity extends AppCompatActivity {
 
         Button btn = findViewById(R.id.btnAbrirYoutube);
         btn.setOnClickListener(v -> {
-            String url = "escribe aquí"; // Ej: https://www.youtube.com/watch?v=XXXX
+            String url = "https://youtube.com/shorts/HhvkFWWwcWk?si=54QSpSkJyscrWWpW";
             Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
             startActivity(i);
         });

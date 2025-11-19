@@ -8,17 +8,20 @@
 
     <TextView
         android:text="@string/video_title"
-        android:textColor="#197A1E"
+        android:textColor="#7A3928"
         android:textSize="20sp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
 
     <Button
         android:id="@+id/btnAbrirYoutube"
         android:text="@string/ver_en_youtube"
         android:layout_marginTop="12dp"
-        android:backgroundTint="#197A1E"
-        android:textColor="@android:color/black"
+        android:backgroundTint="#E91E32"
+        android:textColor="@color/white"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 

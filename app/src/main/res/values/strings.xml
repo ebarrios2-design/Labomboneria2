@@ -6,69 +6,70 @@
     <string name="login_pass_hint">Contraseña</string>
     <string name="vacio">vacio</string>
     <string name="back_to_menu"> ir al Inicio</string>
-    <string name="video_title">video</string>
+    <string name="video_title">Visita nuestro canal en  Youtube</string>
     <string name="ver_en_youtube">Ver en YouTube</string>
     <string name="tema_principal_title">Actividad Principal</string>
-    <string name="descripci_n_del_producto_servicio_escribe_aqui">Amakao es una empresa dedicada a la fabricación y comercialización de bombones de chocolate artesanales, creada con el propósito de ofrecer experiencias únicas de sabor y calidad. Nuestro trabajo se centra en transformar el cacao en pequeñas obras de arte gastronómicas, combinando tradición chocolatera con innovación en recetas y presentaciones. \n \n
-        La actividad principal  abarca:\n \n
+    <string name="descripci_n_del_producto_servicio_escribe_aqui">Amakao es una empresa dedicada a la fabricación y comercialización de bombones de chocolate artesanales, creada con el propósito de ofrecer experiencias únicas de sabor y calidad. Nuestro trabajo se centra en transformar el cacao en pequeñas obras de arte gastronómicas, combinando tradición chocolatera con innovación en recetas y presentaciones. \n\n<b>Actividad principal  abarca:</b> Selección de materias primas de excelencia, utilizando cacao fino de aroma y otros ingredientes naturales cuidadosamente escogidos.
 
-Selección de materias primas de excelencia, utilizando cacao fino de aroma y otros ingredientes naturales cuidadosamente escogidos. \n
+Utilizamos cacao fino de aroma y otros ingredientes naturales cuidadosamente escogidos para garantizar calidad y autenticidad.
 
-Elaboración artesanal de bombones, con rellenos variados como frutas, frutos secos, licores y cremas, que buscan sorprender al paladar. \n
+Diseño y empaques exclusivos, que transmiten elegancia y convierten cada bombón en un detalle perfecto para regalar o disfrutar.
 
-Diseño y empaques exclusivos, que transmiten elegancia y convierten cada bombón en un detalle perfecto para regalar o disfrutar. \n
+Distribución y venta, tanto en puntos físicos como en plataformas digitales, acercando nuestros productos a clientes locales y nacionales.
 
-Distribución y venta, tanto en puntos físicos como en plataformas digitales, acercando nuestros productos a clientes locales y nacionales. \n
-
-Compromiso con la sostenibilidad, apoyando a productores de cacao y fomentando prácticas responsables en toda la cadena de valor. \n
+Compromiso con la sostenibilidad, apoyando a productores de cacao y fomentando prácticas responsables en toda la cadena de valor.
 
 </string>
+
+
+
+
+
     <string name="la_bomboner_a_escribe_aqu">Amakao</string>
     <string name="splash_welcome">splash_welcome</string>
-    <string name="redes_title">redes_title</string>
-    <string name="instagram">Instagram</string>
-    <string name="facebook">Facebook</string>
-    <string name="tiktok">TikTok</string>
+    <string name="redes_title">Siguenos en </string>
+    <string name="instagram">Instagram \n @AMAKAO_OFICIAL</string>
+    <string name="facebook">Facebook \n AMAKAO_OFICIAL</string>
+    <string name="tiktok">TikTok\n AMAKAO_OFICIAL</string>
     <string name="quienes_somos_title">Quienes Somos</string>
-    <string name="descripci_n_breve_de_la_empresa_escribe_aqu">En AMAKAO somos un equipo apasionado por el arte de transformar el cacao en experiencias únicas. Nos dedicamos a la fabricación artesanal de bombones de chocolate, cuidando cada detalle desde la selección de ingredientes hasta la presentación final de nuestros productos.
+    <string name="descripci_n_breve_de_la_empresa_escribe_aqu">En AMAKÁO somos un equipo apasionado por el arte de transformar el cacao en experiencias únicas. \n\nNos dedicamos a la fabricación artesanal de bombones de chocolate, cuidando cada detalle desde la selección de ingredientes hasta la presentación final de nuestros productos.
 
-Nuestra esencia se basa en:
+\n\nNuestra esencia se basa en:
 
 Calidad y tradición: trabajamos con cacao fino y técnicas que respetan la cultura chocolatera.
 
-Innovación constante: exploramos nuevos sabores, rellenos y combinaciones para sorprender a nuestros clientes.
+Innovación constante: exploramos nuevos sabores, rellenos y combinaciones para sorprender a nuestros clientes.\n\nCompromiso humano: detrás de cada bombón hay un grupo de personas que comparte la misma pasión por el chocolate y el deseo de crear momentos memorables.
 
-Compromiso humano: detrás de cada bombón hay un grupo de personas que comparte la misma pasión por el chocolate y el deseo de crear momentos memorables.
-
-Sostenibilidad y responsabilidad: apoyamos a productores locales y fomentamos prácticas responsables en toda la cadena de valor.
+\n\nSostenibilidad y responsabilidad: apoyamos a productores locales y fomentamos prácticas responsables en toda la cadena de valor.
 
 Más que una empresa, somos una familia que busca endulzar la vida de nuestros clientes y convertir cada bombón en un detalle especial para regalar o disfrutar.</string>
     <string name="nombre_escribe_aqu">Nombre: Esteban Barrios</string>
-    <string name="rol_escribe_aqu">Rol: Gerente Comercial</string>
-    <string name="contacto_escribe_aqu">Contacto: +573115786026</string>
-    <string name="misi_n_escribe_aqu">Mision: \n Nuestra misión es endulzar la vida de nuestros clientes ofreciendo bombones de chocolate artesanales de la más alta calidad, elaborados con ingredientes seleccionados y técnicas tradicionales que resaltan el sabor auténtico del cacao. Buscamos transmitir momentos de felicidad y compartir la pasión por el chocolate, promoviendo además el consumo responsable y el apoyo a productores locales.</string>
-    <string name="visi_n_escribe_aqu">Vision : \n Nuestra visión es convertirnos en la marca líder de bombones de chocolate en la región y expandirnos a nivel nacional e internacional, siendo reconocidos por la innovación en sabores, el compromiso con la sostenibilidad y la creación de experiencias únicas que conecten a las personas con la cultura del cacao y el placer de lo dulce.</string>
-    <string name="actividad_principal_de_la_empresa_escribe_aqu">Actividad principal de la empresa: \n \n Una empresa dedicada a la fabricación de bombones de chocolate desarrolla su actividad principal en la elaboración artesanal e industrial de productos de confitería a base de cacao. Su proceso incluye la selección de materias primas de calidad, la creación de recetas innovadoras y tradicionales, y la producción de bombones rellenos, decorados o con diferentes coberturas.</string>
-    <string name="menu_title">Menu</string>
+    <string name="rol_escribe_aqu">Gerente Comercial</string>
+    <string name="contacto_escribe_aqu">Contacto: (+57)3115786026</string>
+    <string name="mision_vision"> Declaración Institucional</string>
+    <string name="misi_n_escribe_aqu"><b>Misión:</b> <br/> Endulzar la vida de nuestros clientes ofreciendo bombones de chocolate artesanales de la más alta calidad, elaborados con ingredientes seleccionados y técnicas tradicionales que resaltan el sabor auténtico del cacao. Buscamos transmitir momentos de felicidad y compartir la pasión por el chocolate, promoviendo además el consumo responsable y el apoyo a productores locales.</string>
+    <string name="visi_n_escribe_aqu"><b>Vision: </b>Convertirnos en la marca líder de bombones de chocolate en la región y expandirnos a nivel nacional e internacional, siendo reconocidos por la innovación en sabores, el compromiso con la sostenibilidad y la creación de experiencias únicas que conecten a las personas con la cultura del cacao y el placer de lo dulce.</string>
+    <string name="actividad_principal_de_la_empresa_escribe_aqu"> <b>Actividad principal de la empresa:</b> Empresa dedicada a la fabricación de bombones de chocolate desarrolla su actividad principal en la elaboración artesanal e industrial de productos de confitería a base de cacao. Su proceso incluye la selección de materias primas de calidad, la creación de recetas innovadoras y tradicionales, y la producción de bombones rellenos, decorados o con diferentes coberturas.</string>
+    <string name="menu_title">Menu Principal</string>
     <string name="menu_tema_principal">Nuestro Trabajo</string>
-    <string name="menu_mision_vision">Mision Vision</string>
+    <string name="menu_mision_vision">Declaración Institucional</string>
     <string name="menu_quienes_somos">Quienes Somos</string>
     <string name="menu_galeria">Galeria</string>
-    <string name="menu_video">Video</string>
+    <string name="menu_video">Visita nuetro canal en  Youtube</string>
     <string name="menu_contactanos">Contactanos</string>
     <string name="menu_redes">Redes Sociales</string>
-    <string name="menu_calculo">Calculo</string>
+    <string name="menu_calculo">Calculo tu Pedido</string>
     <string name="menu_salir">salir de la app</string>
-    <string name="contactanos_title">Contactanos</string>
-    <string name="correo_escribe_aqu">Correo: amakao.colombia@gmail.com</string>
-    <string name="tel_fono_escribe_aqu">Teléfono: +573115786026</string>
+    <string name="contactanos_title">Contactanos \n\n</string>
+    <string name="correo_escribe_aqu">Correo:\n \n amakao.colombia@gmail.com \n \n</string>
+    <string name="tel_fono_escribe_aqu">Teléfono: \n \n(+57) 3115786026</string>
     <string name="direcci_n_escribe_aqu">Dirección: Kilometro 18 via San Vicente de Chucuri</string>
     <string name="enviar_correo">Enviar correo</string>
-    <string name="calculo_title">Calculo</string>
-    <string name="cantidad_unidades">Cantidad (unidades)</string>
-    <string name="precio_unitario">Precio unitario</string>
-    <string name="descuento">Descuento (%)</string>
+    <string name="calculo_title">Calcula tu compra</string>
+    <string name="cantidad_unidades">Cantidad que necesitas (unidades)</string>
+    <string name="precio_unitario">Precio unitario segun el catalogo</string>
+    <string name="descuento">Descuento variable segun catalogo(%)</string>
     <string name="calcular_total">Calcular total</string>
-    <string name="total_escribe_aqu">Total: escribe aquí</string>
-    <string name="mision_vision"> Mision Vision</string>
+    <string name="total_escribe_aqu">Total:</string>
+
 </resources>

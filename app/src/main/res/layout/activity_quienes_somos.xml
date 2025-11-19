@@ -13,16 +13,21 @@
         <TextView
             android:text="@string/quienes_somos_title"
             android:textSize="20sp"
-            android:textColor="#197A1E"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:textColor="#7A3928"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:gravity="center"
+            />
 
         <TextView
             android:text="@string/descripci_n_breve_de_la_empresa_escribe_aqu"
             android:layout_marginTop="8dp"
-            android:textColor="#197A1E"
+            android:textColor="#7A3928"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            android:justificationMode="inter_word"
+            android:lineSpacingExtra="6dp"/>
 
         <!-- Tarjeta de integrante -->
         <LinearLayout
@@ -40,26 +45,26 @@
                 android:layout_height="80dp"/>
 
             <LinearLayout
-                android:orientation="vertical"
-                android:layout_marginStart="12dp"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
 
                 <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
                     android:text="@string/nombre_escribe_aqu"
-                    android:textStyle="bold"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
+                    android:textStyle="bold" />
 
                 <TextView
-                    android:text="@string/rol_escribe_aqu"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
+                    android:layout_height="wrap_content"
+                    android:text="@string/rol_escribe_aqu" />
 
                 <TextView
-                    android:text="@string/contacto_escribe_aqu"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
+                    android:layout_height="wrap_content"
+                    android:text="@string/contacto_escribe_aqu" />
             </LinearLayout>
         </LinearLayout>
 

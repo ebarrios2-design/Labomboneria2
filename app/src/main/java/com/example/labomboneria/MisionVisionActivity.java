@@ -11,5 +11,10 @@ public class MisionVisionActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_mision_vision);
         NavigationUtil.attachBackToMenu(this);
+
+
+
+
+
     }
 }

@@ -9,6 +9,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/back_to_menu"
-        android:backgroundTint="#197A1E"
-        android:textColor="@android:color/white"/>
+        android:backgroundTint="#7A3928"
+        android:textColor="@android:color/white"
+        />
 </FrameLayout>

@@ -1,47 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:background="#FFFFFF"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:scrollbarStyle="outsideOverlay">
 
     <LinearLayout
-        android:orientation="vertical"
-        android:padding="16dp"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
 
         <TextView
+            android:layout_width="match_parent"
+            android:layout_height="153dp"
+            android:gravity="center"
             android:text="@string/contactanos_title"
-            android:textColor="#197A1E"
+            android:textColor="#7A3928"
             android:textSize="20sp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:textStyle="bold"
+
+            />
 
         <TextView
-            android:text="@string/correo_escribe_aqu"
+            android:layout_width="match_parent"
+            android:layout_height="164dp"
             android:layout_marginTop="8dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:text="@string/correo_escribe_aqu"
+            android:textColor="#7A3928"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
 
         <TextView
+            android:layout_width="match_parent"
+            android:layout_height="187dp"
+            android:gravity="center"
             android:text="@string/tel_fono_escribe_aqu"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:textColor="#7A3928"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
 
         <TextView
-            android:text="@string/direcci_n_escribe_aqu"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content" />
+
 
         <Button
             android:id="@+id/btnEnviarCorreo"
-            android:text="@string/enviar_correo"
-            android:layout_marginTop="12dp"
-            android:backgroundTint="#197A1E"
-            android:textColor="@android:color/white"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#7A3928"
+            android:text="@string/enviar_correo"
+            android:textColor="@android:color/white" />
 
-        <include layout="@layout/view_back_to_menu"/>
+        <include layout="@layout/view_back_to_menu" />
+
     </LinearLayout>
 </ScrollView>

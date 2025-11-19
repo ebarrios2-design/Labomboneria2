@@ -12,25 +12,30 @@
         android:layout_height="wrap_content">
 
         <ImageView
-            android:layout_width="276dp"
-            android:layout_height="353dp"
+            android:layout_width="332dp"
+            android:layout_height="360dp"
             android:contentDescription="@string/app_name"
             android:src="@drawable/amakao" />
 
         <TextView
             android:text="@string/login_title"
             android:textColor="#8A5708"
-            android:textSize="22sp"
+            android:textSize="30dp"
             android:layout_marginTop="12dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:gravity="center"
+
+
+            />
 
         <EditText
             android:id="@+id/etUser"
             android:hint="@string/login_user_hint"
             android:layout_marginTop="20dp"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content" />
 
         <EditText
             android:id="@+id/etPass"

@@ -12,7 +12,7 @@
 
         <TextView
             android:text="@string/calculo_title"
-            android:textColor="#197A1E"
+            android:textColor="#7A3928"
             android:textSize="20sp"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"/>
@@ -45,7 +45,7 @@
             android:id="@+id/btnCalcular"
             android:text="@string/calcular_total"
             android:layout_marginTop="12dp"
-            android:backgroundTint="#197A1E"
+            android:backgroundTint="#7A3928"
             android:textColor="@android:color/white"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
